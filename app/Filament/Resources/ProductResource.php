@@ -10,6 +10,7 @@ use Filament\Forms\Components\Section;
 use Filament\Forms\Components\SpatieMediaLibraryFileUpload;
 use Filament\Forms\Components\SpatieTagsInput;
 use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\MarkdownEditor;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
@@ -52,7 +53,9 @@ class ProductResource extends Resource
                         ->prefix('Rp'),
                     TextInput::make('weight')
                         ->numeric()
-                        ->suffix('gram')
+                        ->suffix('gram'),
+                    MarkdownEditor::make('description')
+                        ->label("Description")
                 ])
             ]);
     }
