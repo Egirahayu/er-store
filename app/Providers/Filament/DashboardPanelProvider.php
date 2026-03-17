@@ -27,6 +27,7 @@ class DashboardPanelProvider extends PanelProvider
             ->id('dashboard')
             ->path('dashboard')
             ->login()
+            ->favicon(asset('ER.png'))
             ->colors([
                 'primary' => Color::Amber,
             ])
